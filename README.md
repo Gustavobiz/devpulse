@@ -116,14 +116,3 @@ A API possui documentação interativa gerada automaticamente via SmallRye OpenA
 ### link video:
 
 https://drive.google.com/drive/folders/1MI7Gh15qZqL2rOEKyB1uKyapj6PN__5g?usp=sharing
-
-Categoria O que identificar
-Requisitos funcionais Funcionalidades ausentes ou incompletas
-Interface Telas, botões, formulários e responsividade
-Backend APIs, regras de negócio e validações
-Banco de dados Tabelas, relacionamentos e migrações
-Segurança Autenticação, permissões e vulnerabilidades
-Integrações Serviços externos e APIs
-Testes Funcionalidades ainda não testadas
-Documentação Instalação, configuração e utilização
-Implantação Configuração do ambiente de produção
