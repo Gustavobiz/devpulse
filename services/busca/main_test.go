@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	buscav1 "github.com/gustavobiz/devpulse/services/busca/gen/v1"
+	buscav1 "github.com/gustavobiz/devpulse/services/busca/gen/devpulse/v1"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )
