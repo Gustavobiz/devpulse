@@ -1,0 +1,40 @@
+// Definição do contrato v1 para o serviço de busca de issues do DevPulse.
+syntax = "proto3";
+
+package devpulse.v1;
+
+option go_package = "github.com/gustavobiz/devpulse/services/busca/gen/v1;buscav1";
+option java_package = "br.ufrn.dim0547.grpc.v1";
+option java_multiple_files = true;
+
+// Serviço responsável por realizar buscas otimizadas de issues.
+service ServicoDeBusca {
+  // Realiza a busca de issues com base num termo de pesquisa.
+  rpc BuscarIssues (BuscarIssuesRequest) returns (BuscarIssuesResponse);
+}
+
+// Requisição para buscar issues com filtros.
+message BuscarIssuesRequest {
+  // Termo textual de busca (ex: "bug", "good first issue").
+  string termo = 1;
+  // Limite máximo de resultados devolvidos.
+  int32 limite = 2;
+}
+
+// Resposta contendo a lista de issues encontradas.
+message BuscarIssuesResponse {
+  // Estrutura simplificada da issue localizada.
+  message IssueDTO {
+    // Identificador único da issue.
+    string id = 1;
+    // Título da issue.
+    string titulo = 2;
+    // URL de acesso à issue no repositório de origem.
+    string url = 3;
+    // Nome do repositório/fonte de origem.
+    string repositorio = 4;
+  }
+
+  // Lista de issues que correspondem aos critérios de busca.
+  repeated IssueDTO issues = 1;
+}
