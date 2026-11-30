@@ -1,8 +1,8 @@
 package br.ufrn.dim0547.adaptadores.grpc;
 
-import devpulse.v1.BuscarIssuesRequest;
-import devpulse.v1.BuscarIssuesResponse;
-import devpulse.v1.ServicoDeBuscaGrpc;
+import br.ufrn.dim0547.busca.v1.BuscarIssuesRequest;
+import br.ufrn.dim0547.busca.v1.BuscarIssuesResponse;
+import br.ufrn.dim0547.busca.v1.ServicoDeBuscaGrpc;
 import io.quarkus.grpc.GrpcClient;
 import io.smallrye.common.annotation.Blocking;
 import jakarta.enterprise.context.ApplicationScoped;
