@@ -1,8 +1,10 @@
-version: v1
-breaking:
-  use:
-    - FILE
+version: v2
+modules:
+  - path: protos
 lint:
   use:
     - STANDARD
     - COMMENTS
+breaking:
+  use:
+    - FILE
